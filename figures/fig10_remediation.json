@@ -1,0 +1,7 @@
+{
+  "figure": "fig10_remediation",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/summary.csv"
+  ],
+  "note": "Savings are simulated and de-duplicated."
+}

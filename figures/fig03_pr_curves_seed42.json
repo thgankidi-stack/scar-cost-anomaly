@@ -1,0 +1,8 @@
+{
+  "figure": "fig03_pr_curves_seed42",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/scores.parquet",
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/ground_truth/labels.parquet"
+  ],
+  "note": ""
+}

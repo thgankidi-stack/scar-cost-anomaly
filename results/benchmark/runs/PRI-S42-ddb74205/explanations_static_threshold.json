@@ -1,0 +1,5507 @@
+[
+  {
+    "anomaly_id": "INC-00001",
+    "anomaly_score": 1.4349,
+    "detector": "static_threshold",
+    "end_hour": 1711,
+    "excess_credits_estimate": 4.6488,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 1.6891,
+      "exec_max": 0.0002,
+      "exec_mean": 0.9066,
+      "gb_per_query": 1.1663,
+      "idle": 1.493,
+      "nq": 0.9098
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.7639,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00014262",
+      "SYN-P42-00014266",
+      "SYN-P42-00014264",
+      "SYN-P42-00014263",
+      "SYN-P42-00014259"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4341
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.3013
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2645
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1710,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00002",
+    "anomaly_score": 1.3631,
+    "detector": "static_threshold",
+    "end_hour": 1781,
+    "excess_credits_estimate": 14.9937,
+    "expected_credits": 8.4602,
+    "feature_contributions": {
+      "credits": 1.2353,
+      "exec_max": 1.1513,
+      "exec_mean": 0.1966,
+      "gb_per_query": 0.2663,
+      "idle": 0.3885,
+      "nq": 1.7507
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 23.4539,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00014509",
+      "SYN-P42-00014478",
+      "SYN-P42-00014471",
+      "SYN-P42-00014492",
+      "SYN-P42-00014489"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4971
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3269
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1103
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1777,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 44,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00003",
+    "anomaly_score": 1.2467,
+    "detector": "static_threshold",
+    "end_hour": 1874,
+    "excess_credits_estimate": 3.7613,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 1.2942,
+      "exec_max": 1.3619,
+      "exec_mean": 0.055,
+      "gb_per_query": 0.3023,
+      "idle": 1.493,
+      "nq": 1.9616
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.8764,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00014807",
+      "SYN-P42-00014805",
+      "SYN-P42-00014803",
+      "SYN-P42-00014799",
+      "SYN-P42-00014798"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3927
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2989
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2726
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1873,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00004",
+    "anomaly_score": 1.6471,
+    "detector": "static_threshold",
+    "end_hour": 1905,
+    "excess_credits_estimate": 25.8201,
+    "expected_credits": 16.9204,
+    "feature_contributions": {
+      "credits": 1.264,
+      "exec_max": 0.5071,
+      "exec_mean": 0.0549,
+      "fail": 1.1552,
+      "gb_per_query": 0.263,
+      "idle": 0.5893,
+      "nq": 2.2489
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 42.7405,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00014981",
+      "SYN-P42-00014913",
+      "SYN-P42-00014982",
+      "SYN-P42-00014922",
+      "SYN-P42-00014987"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4826
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.2479
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1265
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1897,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 8,
+      "max_queued_s": 0.0,
+      "n_failed": 2,
+      "n_queries": 95,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00005",
+    "anomaly_score": 1.6531,
+    "detector": "static_threshold",
+    "end_hour": 1927,
+    "excess_credits_estimate": 31.9029,
+    "expected_credits": 16.9204,
+    "feature_contributions": {
+      "credits": 1.6529,
+      "exec_max": 0.7479,
+      "exec_mean": 0.2528,
+      "fail": 0.5776,
+      "gb_per_query": 0.362,
+      "idle": 0.5404,
+      "nq": 2.9369
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 48.8233,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015185",
+      "SYN-P42-00015139",
+      "SYN-P42-00015167",
+      "SYN-P42-00015215",
+      "SYN-P42-00015171"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5747
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1464
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.113
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1919,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 8,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 121,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00006",
+    "anomaly_score": 1.213,
+    "detector": "static_threshold",
+    "end_hour": 1933,
+    "excess_credits_estimate": 3.6025,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 2.5985,
+      "exec_max": 2.8729,
+      "exec_mean": 0.5372,
+      "gb_per_query": 1.2184,
+      "idle": 2.0635,
+      "nq": 2.7637
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.7176,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015252",
+      "SYN-P42-00015257",
+      "SYN-P42-00015255",
+      "SYN-P42-00015253",
+      "SYN-P42-00015256"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3349
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3222
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2406
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1932,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00007",
+    "anomaly_score": 1.3213,
+    "detector": "static_threshold",
+    "end_hour": 1939,
+    "excess_credits_estimate": 4.1132,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 2.8549,
+      "exec_max": 2.6965,
+      "exec_mean": 1.8969,
+      "gb_per_query": 0.0178,
+      "nq": 3.3493
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.2282,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015297",
+      "SYN-P42-00015296",
+      "SYN-P42-00015302",
+      "SYN-P42-00015295",
+      "SYN-P42-00015299"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4783
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.385
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.1367
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1938,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 10,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00008",
+    "anomaly_score": 1.5322,
+    "detector": "static_threshold",
+    "end_hour": 1951,
+    "excess_credits_estimate": 27.5995,
+    "expected_credits": 12.6903,
+    "feature_contributions": {
+      "credits": 1.5962,
+      "exec_max": 0.5459,
+      "exec_mean": 0.1323,
+      "fail": 1.5403,
+      "gb_per_query": 0.1033,
+      "idle": 0.3367,
+      "nq": 3.0299
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 40.2897,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015376",
+      "SYN-P42-00015366",
+      "SYN-P42-00015374",
+      "SYN-P42-00015377",
+      "SYN-P42-00015442"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5439
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.2765
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.098
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1945,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 6,
+      "max_queued_s": 0.0,
+      "n_failed": 2,
+      "n_queries": 105,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00009",
+    "anomaly_score": 1.2668,
+    "detector": "static_threshold",
+    "end_hour": 1961,
+    "excess_credits_estimate": 3.8561,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 2.4591,
+      "exec_max": 1.8212,
+      "exec_mean": 0.7996,
+      "gb_per_query": 0.4053,
+      "idle": 2.0346,
+      "nq": 3.0298
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.9712,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015495",
+      "SYN-P42-00015500",
+      "SYN-P42-00015497",
+      "SYN-P42-00015498",
+      "SYN-P42-00015499"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4046
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2717
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2432
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1960,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 10,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00010",
+    "anomaly_score": 1.2155,
+    "detector": "static_threshold",
+    "end_hour": 1966,
+    "excess_credits_estimate": 3.6144,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 2.4593,
+      "exec_max": 1.5835,
+      "exec_mean": 0.1427,
+      "gb_per_query": 1.4041,
+      "idle": 1.2449,
+      "nq": 3.7576
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.7294,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015540",
+      "SYN-P42-00015543",
+      "SYN-P42-00015537",
+      "SYN-P42-00015534",
+      "SYN-P42-00015531"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5106
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2152
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1692
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1965,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 13,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00011",
+    "anomaly_score": 1.2419,
+    "detector": "static_threshold",
+    "end_hour": 1996,
+    "excess_credits_estimate": 3.7388,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 1.1843,
+      "exec_max": 0.1642,
+      "idle": 0.8192,
+      "nq": 1.7552
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.8538,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015626",
+      "SYN-P42-00015625",
+      "SYN-P42-00015624",
+      "SYN-P42-00015620",
+      "SYN-P42-00015627"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.6409
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2991
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.06
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1995,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00012",
+    "anomaly_score": 1.3172,
+    "detector": "static_threshold",
+    "end_hour": 2070,
+    "excess_credits_estimate": 4.0937,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 1.2336,
+      "exec_max": 1.6344,
+      "exec_mean": 0.3279,
+      "gb_per_query": 1.2315,
+      "idle": 0.425,
+      "nq": 0.7034
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.2087,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015890",
+      "SYN-P42-00015889",
+      "SYN-P42-00015888",
+      "SYN-P42-00015892",
+      "SYN-P42-00015894"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.4614
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.2201
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1986
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2069,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00013",
+    "anomaly_score": 1.3842,
+    "detector": "static_threshold",
+    "end_hour": 2096,
+    "excess_credits_estimate": 4.4095,
+    "expected_credits": 2.115,
+    "feature_contributions": {
+      "credits": 2.7887,
+      "exec_max": 2.0817,
+      "exec_mean": 1.3555,
+      "idle": 1.2213,
+      "nq": 3.0687
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.5245,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00015988",
+      "SYN-P42-00015990",
+      "SYN-P42-00015991",
+      "SYN-P42-00015992",
+      "SYN-P42-00015996"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4353
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2953
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1732
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2095,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH002"
+  },
+  {
+    "anomaly_id": "INC-00014",
+    "anomaly_score": 1.2112,
+    "detector": "static_threshold",
+    "end_hour": 2118,
+    "excess_credits_estimate": 9.36,
+    "expected_credits": 6.1876,
+    "feature_contributions": {
+      "credits": 1.0316,
+      "exec_max": 0.6291,
+      "gb_per_query": 0.0721,
+      "idle": 0.2968,
+      "nq": 1.9265
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 15.5475,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00024346",
+      "SYN-P42-00024364",
+      "SYN-P42-00024378",
+      "SYN-P42-00024341",
+      "SYN-P42-00024357"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.667
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2178
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1028
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2114,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 4,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 62,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH003"
+  },
+  {
+    "anomaly_id": "INC-00015",
+    "anomaly_score": 1.7072,
+    "detector": "static_threshold",
+    "end_hour": 1663,
+    "excess_credits_estimate": 15.792,
+    "expected_credits": 5.4158,
+    "feature_contributions": {
+      "credits": 2.1819,
+      "exec_max": 3.6567,
+      "exec_mean": 4.4271,
+      "gb_per_query": 5.8525,
+      "idle": 0.1103,
+      "nq": 0.5844
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 21.2078,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00028433",
+      "SYN-P42-00028438",
+      "SYN-P42-00028453",
+      "SYN-P42-00028442",
+      "SYN-P42-00028447"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.5415
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3853
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.0616
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1656,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 27,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00016",
+    "anomaly_score": 1.734,
+    "detector": "static_threshold",
+    "end_hour": 1687,
+    "excess_credits_estimate": 17.1714,
+    "expected_credits": 5.4158,
+    "feature_contributions": {
+      "credits": 1.7875,
+      "exec_max": 3.9187,
+      "exec_mean": 4.9853,
+      "gb_per_query": 5.7092,
+      "nq": 0.3238
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 22.5872,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00028480",
+      "SYN-P42-00028478",
+      "SYN-P42-00028491",
+      "SYN-P42-00028482",
+      "SYN-P42-00028497"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.5576
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.4086
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.0338
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1680,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 25,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00017",
+    "anomaly_score": 1.3512,
+    "detector": "static_threshold",
+    "end_hour": 1691,
+    "excess_credits_estimate": 2.3434,
+    "expected_credits": 0.7737,
+    "feature_contributions": {
+      "credits": 3.0112,
+      "exec_max": 5.6231,
+      "exec_mean": 8.2639,
+      "gb_per_query": 4.1166
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 3.1171,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00028500"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.524
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.476
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.0
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1690,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 1,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00018",
+    "anomaly_score": 1.194,
+    "detector": "static_threshold",
+    "end_hour": 1708,
+    "excess_credits_estimate": 1.9808,
+    "expected_credits": 0.7737,
+    "feature_contributions": {
+      "credits": 1.3964,
+      "exec_mean": 0.2041,
+      "gb_per_query": 0.0269,
+      "idle": 0.996,
+      "nq": 1.8128
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.7545,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00028535",
+      "SYN-P42-00028533",
+      "SYN-P42-00028531",
+      "SYN-P42-00028526",
+      "SYN-P42-00028529"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.6199
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3406
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0395
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1707,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00019",
+    "anomaly_score": 1.3134,
+    "detector": "static_threshold",
+    "end_hour": 1781,
+    "excess_credits_estimate": 4.334,
+    "expected_credits": 1.5474,
+    "feature_contributions": {
+      "credits": 1.4909,
+      "exec_max": 0.1169,
+      "exec_mean": 0.3414,
+      "idle": 0.571,
+      "nq": 1.5052
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.8813,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00028737",
+      "SYN-P42-00028726",
+      "SYN-P42-00028730",
+      "SYN-P42-00028734",
+      "SYN-P42-00028738"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.6368
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2415
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0722
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1779,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 2,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 19,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00020",
+    "anomaly_score": 1.3786,
+    "detector": "static_threshold",
+    "end_hour": 1948,
+    "excess_credits_estimate": 2.4065,
+    "expected_credits": 0.7737,
+    "feature_contributions": {
+      "credits": 1.731,
+      "exec_max": 0.3783,
+      "exec_mean": 0.5807,
+      "gb_per_query": 0.213,
+      "idle": 0.7674,
+      "nq": 0.9506
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 3.1802,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00029134",
+      "SYN-P42-00029131",
+      "SYN-P42-00029132",
+      "SYN-P42-00029133",
+      "SYN-P42-00029129"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3813
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3078
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.1592
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1947,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH004"
+  },
+  {
+    "anomaly_id": "INC-00021",
+    "anomaly_score": 1.2071,
+    "detector": "static_threshold",
+    "end_hour": 1639,
+    "excess_credits_estimate": 3.9581,
+    "expected_credits": 2.0898,
+    "feature_contributions": {
+      "credits": 2.1993,
+      "exec_max": 2.0374,
+      "exec_mean": 1.4882,
+      "idle": 1.0721,
+      "nq": 2.8382
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.0479,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00034939",
+      "SYN-P42-00034943",
+      "SYN-P42-00034941",
+      "SYN-P42-00034938",
+      "SYN-P42-00034944"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4241
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3045
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1602
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1638,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00022",
+    "anomaly_score": 1.2139,
+    "detector": "static_threshold",
+    "end_hour": 1687,
+    "excess_credits_estimate": 3.992,
+    "expected_credits": 2.0898,
+    "feature_contributions": {
+      "credits": 1.2784,
+      "idle": 0.4686,
+      "nq": 1.5905
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.0817,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00035106",
+      "SYN-P42-00035107",
+      "SYN-P42-00035101",
+      "SYN-P42-00035105",
+      "SYN-P42-00035102"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.7724
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2276
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.0
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1686,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00023",
+    "anomaly_score": 1.2922,
+    "detector": "static_threshold",
+    "end_hour": 1900,
+    "excess_credits_estimate": 4.3841,
+    "expected_credits": 2.0898,
+    "feature_contributions": {
+      "credits": 1.0796,
+      "exec_max": 0.8713,
+      "exec_mean": 0.9675,
+      "fail": 4.621,
+      "gb_per_query": 0.6884,
+      "idle": 0.4268,
+      "nq": 0.3793
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.4739,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00035776",
+      "SYN-P42-00035772",
+      "SYN-P42-00035777",
+      "SYN-P42-00035775",
+      "SYN-P42-00035774"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.6484
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1223
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.1162
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1899,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00024",
+    "anomaly_score": 1.2083,
+    "detector": "static_threshold",
+    "end_hour": 1950,
+    "excess_credits_estimate": 12.1028,
+    "expected_credits": 8.3591,
+    "feature_contributions": {
+      "credits": 0.6712,
+      "exec_max": 0.4117,
+      "exec_mean": 0.0126,
+      "gb_per_query": 0.0394,
+      "idle": 0.8613,
+      "nq": 0.9194
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 20.4618,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00035962",
+      "SYN-P42-00035939",
+      "SYN-P42-00035931",
+      "SYN-P42-00035949",
+      "SYN-P42-00035954"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4145
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3883
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1856
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1946,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 34,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00025",
+    "anomaly_score": 1.3734,
+    "detector": "static_threshold",
+    "end_hour": 2071,
+    "excess_credits_estimate": 9.3416,
+    "expected_credits": 4.1795,
+    "feature_contributions": {
+      "credits": 1.5117,
+      "exec_max": 0.7644,
+      "exec_mean": 0.2998,
+      "idle": 0.6663,
+      "nq": 1.955
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 13.5211,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00036389",
+      "SYN-P42-00036377",
+      "SYN-P42-00036395",
+      "SYN-P42-00036393",
+      "SYN-P42-00036392"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.553
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2162
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1885
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2069,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 2,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 25,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00026",
+    "anomaly_score": 1.4429,
+    "detector": "static_threshold",
+    "end_hour": 2095,
+    "excess_credits_estimate": 31.5594,
+    "expected_credits": 18.8079,
+    "feature_contributions": {
+      "credits": 1.4744,
+      "exec_max": 0.5662,
+      "exec_mean": 0.2016,
+      "gb_per_query": 0.1892,
+      "idle": 0.7769,
+      "nq": 2.0897
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 50.3672,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00036498",
+      "SYN-P42-00036487",
+      "SYN-P42-00036513",
+      "SYN-P42-00036555",
+      "SYN-P42-00036511"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.576
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2141
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1561
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2086,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 9,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 94,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00027",
+    "anomaly_score": 1.3336,
+    "detector": "static_threshold",
+    "end_hour": 2115,
+    "excess_credits_estimate": 4.5919,
+    "expected_credits": 2.0898,
+    "feature_contributions": {
+      "credits": 1.451,
+      "exec_max": 1.0209,
+      "exec_mean": 0.1699,
+      "nq": 1.0356
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.6817,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00036650",
+      "SYN-P42-00036655",
+      "SYN-P42-00036649",
+      "SYN-P42-00036647",
+      "SYN-P42-00036651"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4836
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.4767
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0397
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2114,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "LARGE"
+      ]
+    },
+    "warehouse_id": "WH005"
+  },
+  {
+    "anomaly_id": "INC-00028",
+    "anomaly_score": 1.1804,
+    "detector": "static_threshold",
+    "end_hour": 1764,
+    "excess_credits_estimate": 1.5216,
+    "expected_credits": 0.4784,
+    "feature_contributions": {
+      "credits": 1.4943,
+      "exec_max": 1.5731,
+      "fail": 4.621,
+      "idle": 1.0183,
+      "nq": 3.9669
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00058088",
+      "SYN-P42-00058078",
+      "SYN-P42-00058080",
+      "SYN-P42-00058063",
+      "SYN-P42-00058060"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.4134
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3548
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1407
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1763,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 40,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH007"
+  },
+  {
+    "anomaly_id": "INC-00029",
+    "anomaly_score": 1.2906,
+    "detector": "static_threshold",
+    "end_hour": 1718,
+    "excess_credits_estimate": 0.6037,
+    "expected_credits": 0.0917,
+    "feature_contributions": {
+      "credits": 1.5361,
+      "idle": 1.6099,
+      "nq": 2.2543
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.6954,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00068039",
+      "SYN-P42-00068045",
+      "SYN-P42-00068055",
+      "SYN-P42-00068038",
+      "SYN-P42-00068049"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5834
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4166
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.0
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1717,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 21,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH008"
+  },
+  {
+    "anomaly_id": "INC-00030",
+    "anomaly_score": 1.4347,
+    "detector": "static_threshold",
+    "end_hour": 1790,
+    "excess_credits_estimate": 0.6813,
+    "expected_credits": 0.0917,
+    "feature_contributions": {
+      "credits": 1.9773,
+      "exec_max": 3.3307,
+      "exec_mean": 0.9144,
+      "gb_per_query": 0.2034,
+      "idle": 1.7265,
+      "nq": 1.6086
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.773,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00068407",
+      "SYN-P42-00068417",
+      "SYN-P42-00068401",
+      "SYN-P42-00068404",
+      "SYN-P42-00068410"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.461
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.239
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2226
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1789,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 18,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH008"
+  },
+  {
+    "anomaly_id": "INC-00031",
+    "anomaly_score": 1.1856,
+    "detector": "static_threshold",
+    "end_hour": 2056,
+    "excess_credits_estimate": 0.5471,
+    "expected_credits": 0.0917,
+    "feature_contributions": {
+      "credits": 1.7647,
+      "exec_max": 1.3512,
+      "gb_per_query": 0.9717,
+      "idle": 1.9026,
+      "nq": 1.8016
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.6388,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00069457",
+      "SYN-P42-00069464",
+      "SYN-P42-00069453",
+      "SYN-P42-00069451",
+      "SYN-P42-00069450"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3433
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3251
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2438
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2055,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 16,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH008"
+  },
+  {
+    "anomaly_id": "INC-00032",
+    "anomaly_score": 2.4132,
+    "detector": "static_threshold",
+    "end_hour": 2128,
+    "excess_credits_estimate": 5.8077,
+    "expected_credits": 0.5505,
+    "feature_contributions": {
+      "credits": 3.5931,
+      "exec_max": 0.3883,
+      "exec_mean": 0.0254,
+      "gb_per_query": 0.3123,
+      "idle": 3.4302,
+      "nq": 4.5182
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.3582,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00069899",
+      "SYN-P42-00069952",
+      "SYN-P42-00069845",
+      "SYN-P42-00069902",
+      "SYN-P42-00069806"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5312
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4033
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0457
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2122,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 6,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 200,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH008"
+  },
+  {
+    "anomaly_id": "INC-00033",
+    "anomaly_score": 1.2773,
+    "detector": "static_threshold",
+    "end_hour": 2149,
+    "excess_credits_estimate": 1.2831,
+    "expected_credits": 0.2752,
+    "feature_contributions": {
+      "credits": 3.2938,
+      "exec_max": 0.8283,
+      "exec_mean": 0.0824,
+      "gb_per_query": 0.6089,
+      "idle": 3.391,
+      "nq": 3.2669
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.5584,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00070070",
+      "SYN-P42-00070075",
+      "SYN-P42-00070094",
+      "SYN-P42-00070089",
+      "SYN-P42-00070074"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.433
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4171
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1058
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2146,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 3,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 38,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH008"
+  },
+  {
+    "anomaly_id": "INC-00034",
+    "anomaly_score": 1.1981,
+    "detector": "static_threshold",
+    "end_hour": 1764,
+    "excess_credits_estimate": 1.9266,
+    "expected_credits": 0.4452,
+    "feature_contributions": {
+      "credits": 1.3327,
+      "gb_per_query": 0.48,
+      "idle": 1.5177,
+      "nq": 1.5624
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.3718,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00087704",
+      "SYN-P42-00087705",
+      "SYN-P42-00087689",
+      "SYN-P42-00087702",
+      "SYN-P42-00087698"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4706
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4571
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0723
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1763,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 21,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00035",
+    "anomaly_score": 1.3116,
+    "detector": "static_threshold",
+    "end_hour": 1861,
+    "excess_credits_estimate": 2.1514,
+    "expected_credits": 0.4452,
+    "feature_contributions": {
+      "credits": 1.3538,
+      "exec_max": 1.4355,
+      "exec_mean": 0.4384,
+      "gb_per_query": 0.3213,
+      "idle": 1.2903,
+      "nq": 0.91
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.5966,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00088118",
+      "SYN-P42-00088113",
+      "SYN-P42-00088121",
+      "SYN-P42-00088125",
+      "SYN-P42-00088111"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3575
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3213
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2266
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1860,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 20,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00036",
+    "anomaly_score": 1.3534,
+    "detector": "static_threshold",
+    "end_hour": 1909,
+    "excess_credits_estimate": 2.234,
+    "expected_credits": 0.4452,
+    "feature_contributions": {
+      "credits": 1.4806,
+      "gb_per_query": 0.3439,
+      "idle": 1.3925,
+      "nq": 2.0298
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.6792,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00088410",
+      "SYN-P42-00088400",
+      "SYN-P42-00088401",
+      "SYN-P42-00088414",
+      "SYN-P42-00088396"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5647
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3874
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0478
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1908,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 27,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00037",
+    "anomaly_score": 1.3958,
+    "detector": "static_threshold",
+    "end_hour": 1935,
+    "excess_credits_estimate": 4.5433,
+    "expected_credits": 0.8905,
+    "feature_contributions": {
+      "credits": 1.7577,
+      "exec_max": 0.1818,
+      "exec_mean": 0.0174,
+      "gb_per_query": 0.3057,
+      "idle": 1.7091,
+      "nq": 1.5733
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.4338,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00088556",
+      "SYN-P42-00088597",
+      "SYN-P42-00088582",
+      "SYN-P42-00088577",
+      "SYN-P42-00088595"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4714
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4339
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0502
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1933,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 48,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00038",
+    "anomaly_score": 1.25,
+    "detector": "static_threshold",
+    "end_hour": 2053,
+    "excess_credits_estimate": 2.0293,
+    "expected_credits": 0.4452,
+    "feature_contributions": {
+      "credits": 1.1604,
+      "exec_max": 0.3021,
+      "fail": 4.621,
+      "idle": 1.0429,
+      "nq": 1.4253
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.4745,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00089053",
+      "SYN-P42-00089046",
+      "SYN-P42-00089049",
+      "SYN-P42-00089056",
+      "SYN-P42-00089063"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.6252
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1928
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1411
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2052,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 23,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00039",
+    "anomaly_score": 1.7136,
+    "detector": "static_threshold",
+    "end_hour": 2081,
+    "excess_credits_estimate": 19.66,
+    "expected_credits": 3.562,
+    "feature_contributions": {
+      "credits": 2.4249,
+      "exec_max": 0.6674,
+      "exec_mean": 0.1514,
+      "fail": 2.9863,
+      "gb_per_query": 0.0997,
+      "idle": 2.153,
+      "nq": 3.0671
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 23.222,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00089405",
+      "SYN-P42-00089247",
+      "SYN-P42-00089407",
+      "SYN-P42-00089284",
+      "SYN-P42-00089293"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3408
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.3318
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2392
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2073,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 8,
+      "max_queued_s": 0.0,
+      "n_failed": 6,
+      "n_queries": 241,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00040",
+    "anomaly_score": 1.5815,
+    "detector": "static_threshold",
+    "end_hour": 2105,
+    "excess_credits_estimate": 16.0798,
+    "expected_credits": 3.1167,
+    "feature_contributions": {
+      "credits": 2.0478,
+      "exec_max": 0.6603,
+      "exec_mean": 0.2485,
+      "gb_per_query": 0.2202,
+      "idle": 1.8194,
+      "nq": 2.7401
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 19.1966,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00089603",
+      "SYN-P42-00089612",
+      "SYN-P42-00089602",
+      "SYN-P42-00089632",
+      "SYN-P42-00089563"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5024
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3336
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1211
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2098,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 7,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 202,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH010"
+  },
+  {
+    "anomaly_id": "INC-00041",
+    "anomaly_score": 1.214,
+    "detector": "static_threshold",
+    "end_hour": 1767,
+    "excess_credits_estimate": 0.9649,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 1.8067,
+      "exec_max": 0.8717,
+      "gb_per_query": 0.1967,
+      "idle": 1.5108,
+      "nq": 3.694
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.9208,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096528",
+      "SYN-P42-00096515",
+      "SYN-P42-00096524",
+      "SYN-P42-00096529",
+      "SYN-P42-00096527"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5982
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2447
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1412
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1766,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 16,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00042",
+    "anomaly_score": 1.2573,
+    "detector": "static_threshold",
+    "end_hour": 1777,
+    "excess_credits_estimate": 1.0333,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.1838,
+      "exec_max": 2.2393,
+      "exec_mean": 0.0305,
+      "gb_per_query": 0.0398,
+      "idle": 1.7827,
+      "nq": 4.0643
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.9892,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096617",
+      "SYN-P42-00096612",
+      "SYN-P42-00096620",
+      "SYN-P42-00096614",
+      "SYN-P42-00096606"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5004
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2757
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2195
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1776,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 15,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00043",
+    "anomaly_score": 1.1807,
+    "detector": "static_threshold",
+    "end_hour": 1783,
+    "excess_credits_estimate": 0.9121,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.2658,
+      "exec_max": 0.2184,
+      "idle": 1.9916,
+      "nq": 3.494
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.8681,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096669",
+      "SYN-P42-00096666",
+      "SYN-P42-00096663",
+      "SYN-P42-00096671",
+      "SYN-P42-00096662"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.6125
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3492
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0383
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1782,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 15,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00044",
+    "anomaly_score": 1.2597,
+    "detector": "static_threshold",
+    "end_hour": 1790,
+    "excess_credits_estimate": 1.037,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.4079,
+      "exec_max": 1.7634,
+      "exec_mean": 1.3335,
+      "gb_per_query": 0.1203,
+      "idle": 2.068,
+      "nq": 3.3898
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.993,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096729",
+      "SYN-P42-00096730",
+      "SYN-P42-00096737",
+      "SYN-P42-00096732",
+      "SYN-P42-00096733"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4265
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2602
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2219
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1789,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 12,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00045",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1795,
+    "excess_credits_estimate": 1.9639,
+    "expected_credits": 1.912,
+    "feature_contributions": {
+      "credits": 1.7786,
+      "exec_max": 1.2901,
+      "exec_mean": 0.0576,
+      "fail": 2.3105,
+      "gb_per_query": 0.2357,
+      "idle": 1.6288,
+      "nq": 2.6919
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 3.8759,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096796",
+      "SYN-P42-00096789",
+      "SYN-P42-00096803",
+      "SYN-P42-00096788",
+      "SYN-P42-00096785"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3337
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.2864
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2019
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1793,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 2,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 23,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00046",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1799,
+    "excess_credits_estimate": 1.044,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.4669,
+      "exec_max": 2.3036,
+      "exec_mean": 0.4782,
+      "idle": 2.1784,
+      "nq": 3.8528
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096844",
+      "SYN-P42-00096847",
+      "SYN-P42-00096837",
+      "SYN-P42-00096846",
+      "SYN-P42-00096838"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4494
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2687
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2541
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1798,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 14,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00047",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1804,
+    "excess_credits_estimate": 1.044,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.4015,
+      "exec_max": 2.835,
+      "exec_mean": 1.5767,
+      "gb_per_query": 0.003,
+      "idle": 2.2413,
+      "nq": 2.5643
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00096887",
+      "SYN-P42-00096880",
+      "SYN-P42-00096882",
+      "SYN-P42-00096881",
+      "SYN-P42-00096883"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3363
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3042
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2659
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1803,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00048",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1827,
+    "excess_credits_estimate": 1.044,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.3169,
+      "exec_max": 0.5847,
+      "fail": 4.621,
+      "idle": 2.2908,
+      "nq": 3.3898
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097056",
+      "SYN-P42-00097064",
+      "SYN-P42-00097061",
+      "SYN-P42-00097054",
+      "SYN-P42-00097058"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.4245
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3114
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2104
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1826,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 12,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00049",
+    "anomaly_score": 1.1875,
+    "detector": "static_threshold",
+    "end_hour": 1832,
+    "excess_credits_estimate": 0.9229,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.1541,
+      "exec_max": 1.2355,
+      "exec_mean": 0.3696,
+      "gb_per_query": 0.6204,
+      "idle": 1.9258,
+      "nq": 3.3898
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.8789,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097090",
+      "SYN-P42-00097092",
+      "SYN-P42-00097099",
+      "SYN-P42-00097093",
+      "SYN-P42-00097098"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4811
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2733
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1753
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1831,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 12,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00050",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1850,
+    "excess_credits_estimate": 6.5557,
+    "expected_credits": 7.6479,
+    "feature_contributions": {
+      "credits": 1.8415,
+      "exec_max": 0.401,
+      "exec_mean": 0.1262,
+      "gb_per_query": 0.1352,
+      "idle": 1.774,
+      "nq": 2.5078
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 14.2036,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097223",
+      "SYN-P42-00097249",
+      "SYN-P42-00097246",
+      "SYN-P42-00097216",
+      "SYN-P42-00097229"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.521
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3685
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0833
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1842,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 8,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 81,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00051",
+    "anomaly_score": 1.1983,
+    "detector": "static_threshold",
+    "end_hour": 1856,
+    "excess_credits_estimate": 0.94,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 1.956,
+      "exec_max": 2.3789,
+      "exec_mean": 0.7647,
+      "fail": 4.621,
+      "idle": 1.8157,
+      "nq": 2.2791
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.896,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097303",
+      "SYN-P42-00097305",
+      "SYN-P42-00097307",
+      "SYN-P42-00097302",
+      "SYN-P42-00097304"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.4026
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2073
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1986
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1855,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00052",
+    "anomaly_score": 1.1818,
+    "detector": "static_threshold",
+    "end_hour": 1861,
+    "excess_credits_estimate": 0.9139,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 1.6961,
+      "exec_max": 0.1995,
+      "gb_per_query": 1.1459,
+      "idle": 1.7503,
+      "nq": 2.8195
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.8698,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097349",
+      "SYN-P42-00097354",
+      "SYN-P42-00097345",
+      "SYN-P42-00097353",
+      "SYN-P42-00097347"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5278
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3276
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.1072
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1860,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 12,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00053",
+    "anomaly_score": 1.2515,
+    "detector": "static_threshold",
+    "end_hour": 1870,
+    "excess_credits_estimate": 2.0,
+    "expected_credits": 1.912,
+    "feature_contributions": {
+      "credits": 1.9253,
+      "exec_max": 1.4228,
+      "exec_mean": 0.5964,
+      "gb_per_query": 0.1639,
+      "idle": 1.652,
+      "nq": 3.3815
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 3.9119,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097427",
+      "SYN-P42-00097438",
+      "SYN-P42-00097431",
+      "SYN-P42-00097434",
+      "SYN-P42-00097418"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4946
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2416
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2081
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1868,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 2,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 24,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00054",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1881,
+    "excess_credits_estimate": 1.044,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.4514,
+      "exec_max": 0.2792,
+      "gb_per_query": 0.3922,
+      "idle": 2.2684,
+      "nq": 2.8604
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097498",
+      "SYN-P42-00097493",
+      "SYN-P42-00097495",
+      "SYN-P42-00097497",
+      "SYN-P42-00097501"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5104
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4048
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0498
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1880,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 10,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00055",
+    "anomaly_score": 1.2641,
+    "detector": "static_threshold",
+    "end_hour": 1921,
+    "excess_credits_estimate": 1.044,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 2.202,
+      "idle": 2.266,
+      "nq": 2.5643
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097655",
+      "SYN-P42-00097659",
+      "SYN-P42-00097660",
+      "SYN-P42-00097661",
+      "SYN-P42-00097653"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5309
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4691
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.0
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1920,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00056",
+    "anomaly_score": 1.2042,
+    "detector": "static_threshold",
+    "end_hour": 1931,
+    "excess_credits_estimate": 0.9492,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 1.9058,
+      "exec_max": 0.6228,
+      "exec_mean": 0.1347,
+      "gb_per_query": 0.1324,
+      "idle": 1.9514,
+      "nq": 1.8898
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.9052,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00097702",
+      "SYN-P42-00097700",
+      "SYN-P42-00097701",
+      "SYN-P42-00097705",
+      "SYN-P42-00097703"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4244
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.411
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1355
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1930,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00057",
+    "anomaly_score": 1.2372,
+    "detector": "static_threshold",
+    "end_hour": 2044,
+    "excess_credits_estimate": 1.0015,
+    "expected_credits": 0.956,
+    "feature_contributions": {
+      "credits": 1.633,
+      "exec_max": 0.7872,
+      "exec_mean": 0.6109,
+      "idle": 1.5834,
+      "nq": 1.6721
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.9575,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00098152",
+      "SYN-P42-00098154",
+      "SYN-P42-00098155",
+      "SYN-P42-00098157",
+      "SYN-P42-00098153"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3846
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3642
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.181
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2043,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        600.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH011"
+  },
+  {
+    "anomaly_id": "INC-00058",
+    "anomaly_score": 1.5262,
+    "detector": "static_threshold",
+    "end_hour": 2083,
+    "excess_credits_estimate": 0.7006,
+    "expected_credits": 0.4038,
+    "feature_contributions": {
+      "credits": 1.9405,
+      "exec_max": 5.965,
+      "exec_mean": 7.5952,
+      "fail": 1.5403,
+      "gb_per_query": 9.3208,
+      "idle": 0.5191,
+      "nq": 0.5
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.1044,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00105563",
+      "SYN-P42-00105571",
+      "SYN-P42-00105572",
+      "SYN-P42-00105567",
+      "SYN-P42-00105565"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.498
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.3512
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.0907
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2080,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "XSMALL"
+      ]
+    },
+    "warehouse_id": "WH012"
+  },
+  {
+    "anomaly_id": "INC-00059",
+    "anomaly_score": 1.2194,
+    "detector": "static_threshold",
+    "end_hour": 1642,
+    "excess_credits_estimate": 0.4693,
+    "expected_credits": 0.3574,
+    "feature_contributions": {
+      "credits": 2.0086,
+      "exec_mean": 0.1482,
+      "idle": 2.1793,
+      "nq": 1.7741
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8267,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00113135",
+      "SYN-P42-00113130",
+      "SYN-P42-00113134",
+      "SYN-P42-00113136",
+      "SYN-P42-00113132"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.5411
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.4405
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.0184
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1641,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00060",
+    "anomaly_score": 1.253,
+    "detector": "static_threshold",
+    "end_hour": 1859,
+    "excess_credits_estimate": 0.4921,
+    "expected_credits": 0.3574,
+    "feature_contributions": {
+      "credits": 2.3044,
+      "exec_max": 1.2785,
+      "exec_mean": 0.6624,
+      "fail": 4.621,
+      "idle": 2.149,
+      "nq": 2.0663
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8495,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00114098",
+      "SYN-P42-00114097",
+      "SYN-P42-00114100",
+      "SYN-P42-00114096",
+      "SYN-P42-00114095"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.4424
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2057
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1978
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1858,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00061",
+    "anomaly_score": 1.3254,
+    "detector": "static_threshold",
+    "end_hour": 2023,
+    "excess_credits_estimate": 0.5412,
+    "expected_credits": 0.3574,
+    "feature_contributions": {
+      "credits": 2.5773,
+      "exec_max": 1.2228,
+      "exec_mean": 0.7586,
+      "gb_per_query": 0.7707,
+      "idle": 2.5731,
+      "nq": 2.4486
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8986,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00114790",
+      "SYN-P42-00114791",
+      "SYN-P42-00114788",
+      "SYN-P42-00114786",
+      "SYN-P42-00114792"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3671
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3493
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1745
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2022,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 10,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00062",
+    "anomaly_score": 1.2356,
+    "detector": "static_threshold",
+    "end_hour": 2113,
+    "excess_credits_estimate": 0.4803,
+    "expected_credits": 0.3574,
+    "feature_contributions": {
+      "credits": 1.8686,
+      "exec_max": 0.3735,
+      "gb_per_query": 0.1859,
+      "idle": 1.9019,
+      "nq": 3.0329
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8377,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00115209",
+      "SYN-P42-00115208",
+      "SYN-P42-00115210",
+      "SYN-P42-00115217",
+      "SYN-P42-00115216"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.5615
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3521
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.0691
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2112,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 12,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00063",
+    "anomaly_score": 1.5055,
+    "detector": "static_threshold",
+    "end_hour": 2130,
+    "excess_credits_estimate": 2.5986,
+    "expected_credits": 2.1444,
+    "feature_contributions": {
+      "credits": 1.8374,
+      "exec_max": 0.695,
+      "exec_mean": 0.1402,
+      "fail": 0.7702,
+      "gb_per_query": 0.4563,
+      "idle": 1.8588,
+      "nq": 2.2221
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 4.743,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00115305",
+      "SYN-P42-00115349",
+      "SYN-P42-00115315",
+      "SYN-P42-00115333",
+      "SYN-P42-00115352"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3802
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3181
+      },
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.1318
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2124,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 6,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 59,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00064",
+    "anomaly_score": 1.5315,
+    "detector": "static_threshold",
+    "end_hour": 2142,
+    "excess_credits_estimate": 2.4704,
+    "expected_credits": 2.1444,
+    "feature_contributions": {
+      "credits": 1.943,
+      "exec_max": 1.2819,
+      "exec_mean": 0.3756,
+      "gb_per_query": 0.3002,
+      "idle": 1.9802,
+      "nq": 2.2152
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 4.6147,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00115441",
+      "SYN-P42-00115417",
+      "SYN-P42-00115434",
+      "SYN-P42-00115456",
+      "SYN-P42-00115420"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3809
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3405
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2204
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2136,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 6,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 55,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00065",
+    "anomaly_score": 1.3434,
+    "detector": "static_threshold",
+    "end_hour": 2154,
+    "excess_credits_estimate": 2.3015,
+    "expected_credits": 2.1444,
+    "feature_contributions": {
+      "credits": 2.1382,
+      "exec_max": 1.5387,
+      "exec_mean": 0.4744,
+      "gb_per_query": 0.5708,
+      "idle": 2.0486,
+      "nq": 2.3746
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 4.4458,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00115546",
+      "SYN-P42-00115555",
+      "SYN-P42-00115551",
+      "SYN-P42-00115515",
+      "SYN-P42-00115529"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3662
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3159
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2373
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2148,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 6,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 52,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH013"
+  },
+  {
+    "anomaly_id": "INC-00066",
+    "anomaly_score": 1.3031,
+    "detector": "static_threshold",
+    "end_hour": 1694,
+    "excess_credits_estimate": 1.1442,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 1.2396,
+      "idle": 1.1588,
+      "nq": 1.2404,
+      "tok": 1.2722
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.5368,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140145",
+      "SYN-P42-00140148",
+      "SYN-P42-00140141",
+      "SYN-P42-00140144",
+      "SYN-P42-00140146"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3465
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3379
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3156
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1693,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00067",
+    "anomaly_score": 1.7874,
+    "detector": "static_threshold",
+    "end_hour": 1769,
+    "excess_credits_estimate": 4.6819,
+    "expected_credits": 1.5706,
+    "feature_contributions": {
+      "credits": 1.4581,
+      "exec_max": 0.6553,
+      "exec_mean": 0.3885,
+      "gb_per_query": 0.207,
+      "idle": 1.2867,
+      "nq": 1.3479,
+      "tok": 1.6565
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.2525,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140362",
+      "SYN-P42-00140360",
+      "SYN-P42-00140351",
+      "SYN-P42-00140354",
+      "SYN-P42-00140371"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3159
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.257
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2454
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1765,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 4,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 36,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00068",
+    "anomaly_score": 1.9785,
+    "detector": "static_threshold",
+    "end_hour": 1794,
+    "excess_credits_estimate": 13.757,
+    "expected_credits": 4.7118,
+    "feature_contributions": {
+      "credits": 1.7262,
+      "exec_max": 1.2526,
+      "exec_mean": 0.4621,
+      "gb_per_query": 0.2077,
+      "idle": 1.4857,
+      "nq": 1.6079,
+      "tok": 2.0148
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 18.4688,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140437",
+      "SYN-P42-00140493",
+      "SYN-P42-00140464",
+      "SYN-P42-00140507",
+      "SYN-P42-00140439"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3009
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2401
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2219
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1782,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 12,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 108,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00069",
+    "anomaly_score": 1.1841,
+    "detector": "static_threshold",
+    "end_hour": 1857,
+    "excess_credits_estimate": 1.0039,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 2.1204,
+      "exec_mean": 0.0067,
+      "idle": 1.9934,
+      "nq": 2.1483,
+      "tok": 2.4564
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.3966,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140658",
+      "SYN-P42-00140662",
+      "SYN-P42-00140660",
+      "SYN-P42-00140657",
+      "SYN-P42-00140656"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3721
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3254
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.302
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1856,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00070",
+    "anomaly_score": 1.4927,
+    "detector": "static_threshold",
+    "end_hour": 1865,
+    "excess_credits_estimate": 3.4968,
+    "expected_credits": 1.178,
+    "feature_contributions": {
+      "credits": 1.6516,
+      "exec_max": 0.5997,
+      "exec_mean": 0.0538,
+      "fail": 1.5403,
+      "idle": 1.5812,
+      "nq": 1.5604,
+      "tok": 1.6431
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 4.6748,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140711",
+      "SYN-P42-00140700",
+      "SYN-P42-00140701",
+      "SYN-P42-00140704",
+      "SYN-P42-00140689"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2364
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2275
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2245
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1862,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 3,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 28,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00071",
+    "anomaly_score": 1.2711,
+    "detector": "static_threshold",
+    "end_hour": 1869,
+    "excess_credits_estimate": 1.1065,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 2.509,
+      "exec_max": 2.4404,
+      "exec_mean": 0.9205,
+      "gb_per_query": 0.5303,
+      "idle": 1.7429,
+      "nq": 2.7634,
+      "tok": 3.5938
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.4992,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140737",
+      "SYN-P42-00140736",
+      "SYN-P42-00140735",
+      "SYN-P42-00140742",
+      "SYN-P42-00140740"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.319
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2453
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2166
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1868,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 1,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 11,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00072",
+    "anomaly_score": 1.2421,
+    "detector": "static_threshold",
+    "end_hour": 1936,
+    "excess_credits_estimate": 1.0722,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 1.5994,
+      "exec_max": 0.7538,
+      "exec_mean": 0.1182,
+      "fail": 4.621,
+      "gb_per_query": 0.6685,
+      "idle": 1.6523,
+      "nq": 1.6349,
+      "tok": 1.3756
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.4649,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140922",
+      "SYN-P42-00140921",
+      "SYN-P42-00140925",
+      "SYN-P42-00140923",
+      "SYN-P42-00140928"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.443
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.1584
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1567
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1935,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00073",
+    "anomaly_score": 1.7241,
+    "detector": "static_threshold",
+    "end_hour": 1979,
+    "excess_credits_estimate": 1.6408,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 4.0805,
+      "exec_max": 1.107,
+      "exec_mean": 0.9078,
+      "idle": 0.7183,
+      "nq": 0.6745,
+      "tok": 6.9069
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0334,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00140997",
+      "SYN-P42-00140998"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.7005
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1123
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.0728
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1978,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 2,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00074",
+    "anomaly_score": 1.2223,
+    "detector": "static_threshold",
+    "end_hour": 2029,
+    "excess_credits_estimate": 1.0489,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 1.1191,
+      "gb_per_query": 0.8556,
+      "idle": 1.3065,
+      "nq": 0.9506,
+      "tok": 0.2521
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.4416,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00141048",
+      "SYN-P42-00141051",
+      "SYN-P42-00141053",
+      "SYN-P42-00141049",
+      "SYN-P42-00141052"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.4448
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3237
+      },
+      {
+        "cause": "QUERY_INEFFICIENCY",
+        "evidence_share": 0.1457
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2028,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00075",
+    "anomaly_score": 1.3896,
+    "detector": "static_threshold",
+    "end_hour": 2057,
+    "excess_credits_estimate": 2.3082,
+    "expected_credits": 0.7853,
+    "feature_contributions": {
+      "credits": 1.6497,
+      "exec_max": 1.9673,
+      "exec_mean": 0.8996,
+      "gb_per_query": 0.1849,
+      "idle": 1.7529,
+      "nq": 1.2928,
+      "tok": 1.1081
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 3.0935,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00141132",
+      "SYN-P42-00141140",
+      "SYN-P42-00141127",
+      "SYN-P42-00141126",
+      "SYN-P42-00141135"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2952
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2631
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.194
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2055,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 16,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00076",
+    "anomaly_score": 1.3299,
+    "detector": "static_threshold",
+    "end_hour": 2077,
+    "excess_credits_estimate": 1.1758,
+    "expected_credits": 0.3927,
+    "feature_contributions": {
+      "credits": 1.3267,
+      "exec_max": 0.0506,
+      "exec_mean": 0.1708,
+      "idle": 1.2334,
+      "nq": 1.1977,
+      "tok": 1.2818
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.5684,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00141187",
+      "SYN-P42-00141189",
+      "SYN-P42-00141190",
+      "SYN-P42-00141185",
+      "SYN-P42-00141186"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.333
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3205
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3112
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2076,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        300.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH016"
+  },
+  {
+    "anomaly_id": "INC-00077",
+    "anomaly_score": 1.2433,
+    "detector": "static_threshold",
+    "end_hour": 1887,
+    "excess_credits_estimate": 0.6906,
+    "expected_credits": 0.1608,
+    "feature_contributions": {
+      "credits": 1.3044,
+      "exec_max": 0.9733,
+      "exec_mean": 0.424,
+      "idle": 1.1779,
+      "nq": 1.102,
+      "tok": 1.3848
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8514,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00144382",
+      "SYN-P42-00144383",
+      "SYN-P42-00144378",
+      "SYN-P42-00144379",
+      "SYN-P42-00144380"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2855
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2429
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2272
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1886,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 6,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH017"
+  },
+  {
+    "anomaly_id": "INC-00078",
+    "anomaly_score": 1.4247,
+    "detector": "static_threshold",
+    "end_hour": 1909,
+    "excess_credits_estimate": 0.8149,
+    "expected_credits": 0.1608,
+    "feature_contributions": {
+      "credits": 1.4775,
+      "exec_max": 1.4369,
+      "exec_mean": 0.1894,
+      "gb_per_query": 0.5036,
+      "idle": 1.1891,
+      "nq": 1.3781,
+      "tok": 1.7674
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.9756,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00144428",
+      "SYN-P42-00144422",
+      "SYN-P42-00144427",
+      "SYN-P42-00144423",
+      "SYN-P42-00144426"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2889
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2349
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2253
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1908,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH017"
+  },
+  {
+    "anomaly_id": "INC-00079",
+    "anomaly_score": 1.1931,
+    "detector": "static_threshold",
+    "end_hour": 2051,
+    "excess_credits_estimate": 0.6563,
+    "expected_credits": 0.1608,
+    "feature_contributions": {
+      "credits": 1.3911,
+      "exec_max": 0.1351,
+      "exec_mean": 0.1425,
+      "idle": 1.4181,
+      "nq": 1.3781,
+      "tok": 1.1172
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.817,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00144621",
+      "SYN-P42-00144619",
+      "SYN-P42-00144618",
+      "SYN-P42-00144622",
+      "SYN-P42-00144620"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3442
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3345
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2712
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2050,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH017"
+  },
+  {
+    "anomaly_id": "INC-00080",
+    "anomaly_score": 4.4302,
+    "detector": "static_threshold",
+    "end_hour": 2078,
+    "excess_credits_estimate": 12.8395,
+    "expected_credits": 1.4469,
+    "feature_contributions": {
+      "credits": 3.0785,
+      "exec_max": 0.2457,
+      "exec_mean": 0.2817,
+      "gb_per_query": 0.256,
+      "idle": 0.4078,
+      "nq": 0.4048,
+      "tok": 5.0693
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 14.2863,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00144675",
+      "SYN-P42-00144670",
+      "SYN-P42-00144682",
+      "SYN-P42-00144663",
+      "SYN-P42-00144677"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.7925
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.0638
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.0633
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2069,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        60.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 26,
+      "warehouse_sizes": [
+        "MEDIUM"
+      ]
+    },
+    "warehouse_id": "WH017"
+  },
+  {
+    "anomaly_id": "INC-00081",
+    "anomaly_score": 1.4053,
+    "detector": "static_threshold",
+    "end_hour": 1694,
+    "excess_credits_estimate": 1.6735,
+    "expected_credits": 0.5951,
+    "feature_contributions": {
+      "credits": 0.847,
+      "exec_max": 0.6726,
+      "exec_mean": 0.3052,
+      "gb_per_query": 0.0627,
+      "idle": 0.8314,
+      "nq": 0.6356,
+      "tok": 0.7886
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.2685,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00153808",
+      "SYN-P42-00153814",
+      "SYN-P42-00153816",
+      "SYN-P42-00153810",
+      "SYN-P42-00153818"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2671
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2534
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.2161
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1690,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 18,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00082",
+    "anomaly_score": 1.2679,
+    "detector": "static_threshold",
+    "end_hour": 1717,
+    "excess_credits_estimate": 0.6595,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 1.1778,
+      "exec_max": 0.6901,
+      "gb_per_query": 0.5495,
+      "idle": 1.338,
+      "nq": 0.6745,
+      "tok": 0.9785
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8083,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00153872",
+      "SYN-P42-00153874",
+      "SYN-P42-00153873",
+      "SYN-P42-00153870",
+      "SYN-P42-00153875"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3382
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2474
+      },
+      {
+        "cause": "RUNAWAY_QUERY",
+        "evidence_share": 0.1745
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1716,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 6,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00083",
+    "anomaly_score": 1.2599,
+    "detector": "static_threshold",
+    "end_hour": 1722,
+    "excess_credits_estimate": 0.6544,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 2.1243,
+      "exec_max": 0.0151,
+      "gb_per_query": 0.0311,
+      "idle": 1.8849,
+      "nq": 1.6251,
+      "tok": 2.4213
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8032,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00153891",
+      "SYN-P42-00153889",
+      "SYN-P42-00153890",
+      "SYN-P42-00153886",
+      "SYN-P42-00153888"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.4061
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3162
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2726
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1721,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 6,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00084",
+    "anomaly_score": 1.242,
+    "detector": "static_threshold",
+    "end_hour": 1747,
+    "excess_credits_estimate": 0.643,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 2.1687,
+      "exec_max": 1.5843,
+      "exec_mean": 0.0277,
+      "gb_per_query": 0.4731,
+      "idle": 2.0596,
+      "nq": 1.9013,
+      "tok": 1.8707
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.7918,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00153941",
+      "SYN-P42-00153939",
+      "SYN-P42-00153937",
+      "SYN-P42-00153940",
+      "SYN-P42-00153938"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2687
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.248
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.244
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1746,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 7,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00085",
+    "anomaly_score": 1.7093,
+    "detector": "static_threshold",
+    "end_hour": 1792,
+    "excess_credits_estimate": 5.1228,
+    "expected_credits": 1.1901,
+    "feature_contributions": {
+      "credits": 1.5309,
+      "exec_max": 0.5864,
+      "exec_mean": 0.2445,
+      "fail": 0.5776,
+      "gb_per_query": 0.1599,
+      "idle": 1.4587,
+      "nq": 1.3134,
+      "tok": 1.368
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 6.3129,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154065",
+      "SYN-P42-00154025",
+      "SYN-P42-00154029",
+      "SYN-P42-00154032",
+      "SYN-P42-00154051"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2649
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2484
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2385
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1784,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 8,
+      "max_queued_s": 0.0,
+      "n_failed": 1,
+      "n_queries": 54,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00086",
+    "anomaly_score": 1.2073,
+    "detector": "static_threshold",
+    "end_hour": 1863,
+    "excess_credits_estimate": 1.2363,
+    "expected_credits": 0.2975,
+    "feature_contributions": {
+      "credits": 0.9417,
+      "exec_max": 0.173,
+      "exec_mean": 0.6293,
+      "idle": 0.9343,
+      "nq": 0.9194,
+      "tok": 0.6855
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.5338,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154160",
+      "SYN-P42-00154164",
+      "SYN-P42-00154155",
+      "SYN-P42-00154157",
+      "SYN-P42-00154153"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3087
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3038
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2265
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1861,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 13,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00087",
+    "anomaly_score": 1.9388,
+    "detector": "static_threshold",
+    "end_hour": 1887,
+    "excess_credits_estimate": 4.1036,
+    "expected_credits": 0.7438,
+    "feature_contributions": {
+      "credits": 1.7317,
+      "exec_max": 0.2514,
+      "exec_mean": 0.1459,
+      "gb_per_query": 0.2237,
+      "idle": 1.4704,
+      "nq": 1.5968,
+      "tok": 1.761
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 4.8474,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154233",
+      "SYN-P42-00154240",
+      "SYN-P42-00154210",
+      "SYN-P42-00154205",
+      "SYN-P42-00154208"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3345
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3033
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2793
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1882,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 45,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00088",
+    "anomaly_score": 2.8975,
+    "detector": "static_threshold",
+    "end_hour": 1911,
+    "excess_credits_estimate": 4.3592,
+    "expected_credits": 0.7438,
+    "feature_contributions": {
+      "credits": 1.7136,
+      "exec_max": 0.1273,
+      "exec_mean": 0.0153,
+      "fail": 2.9296,
+      "gb_per_query": 0.2709,
+      "idle": 1.4904,
+      "nq": 1.7362,
+      "tok": 1.72
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 5.103,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154348",
+      "SYN-P42-00154351",
+      "SYN-P42-00154333",
+      "SYN-P42-00154337",
+      "SYN-P42-00154344"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.3596
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2131
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2111
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1906,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 4,
+      "n_queries": 51,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00089",
+    "anomaly_score": 1.2797,
+    "detector": "static_threshold",
+    "end_hour": 1915,
+    "excess_credits_estimate": 0.6671,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 2.2344,
+      "exec_max": 0.1761,
+      "exec_mean": 0.3267,
+      "gb_per_query": 0.5593,
+      "idle": 1.9437,
+      "nq": 1.6251,
+      "tok": 2.1893
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8158,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154363",
+      "SYN-P42-00154366",
+      "SYN-P42-00154364",
+      "SYN-P42-00154365",
+      "SYN-P42-00154361"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3433
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3048
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2548
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1914,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 6,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00090",
+    "anomaly_score": 2.2098,
+    "detector": "static_threshold",
+    "end_hour": 1934,
+    "excess_credits_estimate": 1.8343,
+    "expected_credits": 0.4463,
+    "feature_contributions": {
+      "credits": 1.3665,
+      "exec_max": 0.1102,
+      "gb_per_query": 0.1608,
+      "idle": 1.0546,
+      "nq": 1.2751,
+      "tok": 1.5051
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.2806,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154407",
+      "SYN-P42-00154412",
+      "SYN-P42-00154402",
+      "SYN-P42-00154403",
+      "SYN-P42-00154405"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3739
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.3168
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.262
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1931,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 20,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00091",
+    "anomaly_score": 1.678,
+    "detector": "static_threshold",
+    "end_hour": 1939,
+    "excess_credits_estimate": 1.7522,
+    "expected_credits": 0.2975,
+    "feature_contributions": {
+      "credits": 2.7098,
+      "exec_max": 0.091,
+      "exec_mean": 0.1472,
+      "fail": 3.662,
+      "gb_per_query": 0.1815,
+      "idle": 2.0095,
+      "nq": 2.1483,
+      "tok": 3.2489
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0498,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154421",
+      "SYN-P42-00154424",
+      "SYN-P42-00154426",
+      "SYN-P42-00154428",
+      "SYN-P42-00154422"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "RETRY_STORM",
+        "evidence_share": 0.3234
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2869
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.1897
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1937,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 2,
+      "n_queries": 16,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00092",
+    "anomaly_score": 1.2731,
+    "detector": "static_threshold",
+    "end_hour": 1945,
+    "excess_credits_estimate": 0.6629,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 3.0607,
+      "exec_max": 0.3995,
+      "idle": 2.5127,
+      "nq": 2.2996,
+      "tok": 3.3266
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8116,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154452",
+      "SYN-P42-00154454",
+      "SYN-P42-00154455",
+      "SYN-P42-00154456",
+      "SYN-P42-00154453"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3896
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2943
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2693
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1944,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 6,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00093",
+    "anomaly_score": 1.9387,
+    "detector": "static_threshold",
+    "end_hour": 1956,
+    "excess_credits_estimate": 1.0872,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 2.6244,
+      "exec_max": 1.7864,
+      "exec_mean": 0.7566,
+      "gb_per_query": 0.078,
+      "idle": 2.083,
+      "nq": 2.0526,
+      "tok": 2.6705
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.2359,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154475",
+      "SYN-P42-00154476",
+      "SYN-P42-00154478",
+      "SYN-P42-00154480",
+      "SYN-P42-00154473"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2964
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2312
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2278
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1955,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 10,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00094",
+    "anomaly_score": 1.3401,
+    "detector": "static_threshold",
+    "end_hour": 1967,
+    "excess_credits_estimate": 0.7056,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 3.0997,
+      "gb_per_query": 0.2271,
+      "idle": 1.9437,
+      "nq": 1.9865,
+      "tok": 3.8307
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.8543,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154506",
+      "SYN-P42-00154507",
+      "SYN-P42-00154508",
+      "SYN-P42-00154509",
+      "SYN-P42-00154510"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.4865
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2523
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2468
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 1966,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 5,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00095",
+    "anomaly_score": 1.9708,
+    "detector": "static_threshold",
+    "end_hour": 2025,
+    "excess_credits_estimate": 1.1076,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 3.7217,
+      "exec_max": 0.2038,
+      "gb_per_query": 0.0675,
+      "idle": 3.2936,
+      "nq": 3.0463,
+      "tok": 3.779
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 1.2564,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154561",
+      "SYN-P42-00154559",
+      "SYN-P42-00154562",
+      "SYN-P42-00154554",
+      "SYN-P42-00154557"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3649
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.318
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2941
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2024,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 9,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00096",
+    "anomaly_score": 1.5344,
+    "detector": "static_threshold",
+    "end_hour": 2035,
+    "excess_credits_estimate": 1.6089,
+    "expected_credits": 0.4463,
+    "feature_contributions": {
+      "credits": 1.4628,
+      "exec_max": 0.1156,
+      "exec_mean": 0.1053,
+      "gb_per_query": 0.4089,
+      "idle": 1.3363,
+      "nq": 1.1755,
+      "tok": 1.5273
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 2.0552,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154596",
+      "SYN-P42-00154598",
+      "SYN-P42-00154587",
+      "SYN-P42-00154592",
+      "SYN-P42-00154589"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.3462
+      },
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.3029
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2664
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2032,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 17,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  },
+  {
+    "anomaly_id": "INC-00097",
+    "anomaly_score": 1.5014,
+    "detector": "static_threshold",
+    "end_hour": 2058,
+    "excess_credits_estimate": 0.8084,
+    "expected_credits": 0.1488,
+    "feature_contributions": {
+      "credits": 2.5169,
+      "exec_max": 0.9948,
+      "exec_mean": 0.6142,
+      "gb_per_query": 0.431,
+      "idle": 2.4595,
+      "nq": 2.1483,
+      "tok": 2.3412
+    },
+    "limitations": "Cause ranking uses fixed driver signatures over hourly aggregates; it cannot separate causes that move the same driver, does not inspect query text or plans, and evidence shares are not probabilities.",
+    "missing_evidence": [],
+    "observed_credits": 0.9572,
+    "query_id_semantics": "synthetic identifiers",
+    "query_ids": [
+      "SYN-P42-00154652",
+      "SYN-P42-00154650",
+      "SYN-P42-00154648",
+      "SYN-P42-00154653",
+      "SYN-P42-00154646"
+    ],
+    "root_cause_candidates": [
+      {
+        "cause": "IDLE_CONSUMPTION",
+        "evidence_share": 0.2905
+      },
+      {
+        "cause": "AI_INFERENCE_SURGE",
+        "evidence_share": 0.2765
+      },
+      {
+        "cause": "WORKLOAD_GROWTH",
+        "evidence_share": 0.2537
+      }
+    ],
+    "score_semantics": "uncalibrated anomaly score (not a probability)",
+    "shap_root_cause_candidates": null,
+    "start_hour": 2057,
+    "supporting_evidence": {
+      "auto_suspend_s": [
+        120.0
+      ],
+      "declared_event_hours": 0,
+      "max_queued_s": 0.0,
+      "n_failed": 0,
+      "n_queries": 8,
+      "warehouse_sizes": [
+        "SMALL"
+      ]
+    },
+    "warehouse_id": "WH019"
+  }
+]

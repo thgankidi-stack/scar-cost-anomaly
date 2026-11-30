@@ -1,0 +1,75 @@
+{
+  "config": {
+    "data": {
+      "anomaly_magnitude": 1.0,
+      "days": 90,
+      "episodes_per_warehouse": 2.5,
+      "generator": "primary",
+      "query_rate_scale": 1.0,
+      "seed": 42,
+      "telemetry_gap_rate": 0.004,
+      "train_frac": 0.6,
+      "valid_frac": 0.15,
+      "warehouses": 20
+    },
+    "detect": {
+      "cahd": {},
+      "detectors": [
+        "static_threshold",
+        "rolling_mad",
+        "seasonal",
+        "isolation_forest",
+        "cahd"
+      ],
+      "merge_gap_hours": 2,
+      "threshold_multiplier": 1.0,
+      "threshold_strategy": "max_f1_validation"
+    },
+    "output_dir": "results/benchmark/runs",
+    "remediation": {
+      "auto_approve_low_risk": true,
+      "effectiveness": 0.8,
+      "mode": "DRY_RUN"
+    }
+  },
+  "config_hash": "ddb7420504b6a97a",
+  "created_utc": "2026-11-29T16:02:55.886032+00:00",
+  "dataset_hashes": {
+    "calendar": "f08c9111471736dc",
+    "episodes": "de01d2e41d771325",
+    "labels": "877f8bece1b00cc1",
+    "metering": "bd641b02e9e6305d",
+    "queries": "c52515b7b8ee5e4f",
+    "warehouses": "1fcf57c3bbe470b6"
+  },
+  "disclaimer": "All credits and savings are SIMULATED from synthetic data; not Snowflake billing.",
+  "execution_mode": "offline-synthetic",
+  "git_commit": "1cd15e9",
+  "n_episodes": 50,
+  "n_queries": 159853,
+  "n_test_episodes": 9,
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.44",
+  "python": "3.12.16",
+  "run_id": "PRI-S42-ddb74205",
+  "runtime_s": 26.360562056999925,
+  "scar_version": "0.1.0",
+  "split_bounds": {
+    "TEST": [
+      1632,
+      2160
+    ],
+    "TRAIN": [
+      0,
+      1296
+    ],
+    "VALIDATION": [
+      1296,
+      1632
+    ]
+  },
+  "stages": [
+    "detect",
+    "explain",
+    "remediate"
+  ]
+}

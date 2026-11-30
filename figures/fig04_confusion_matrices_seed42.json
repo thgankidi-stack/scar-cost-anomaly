@@ -1,0 +1,7 @@
+{
+  "figure": "fig04_confusion_matrices_seed42",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/scores.parquet"
+  ],
+  "note": "TEST hours, seed 42, primary."
+}

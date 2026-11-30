@@ -1,0 +1,57 @@
+{
+  "base_config": {
+    "data": {
+      "anomaly_magnitude": 1.0,
+      "days": 90,
+      "episodes_per_warehouse": 2.5,
+      "generator": "primary",
+      "query_rate_scale": 1.0,
+      "seed": 42,
+      "telemetry_gap_rate": 0.004,
+      "train_frac": 0.6,
+      "valid_frac": 0.15,
+      "warehouses": 20
+    },
+    "detect": {
+      "cahd": {},
+      "detectors": [
+        "static_threshold",
+        "rolling_mad",
+        "seasonal",
+        "isolation_forest",
+        "cahd"
+      ],
+      "merge_gap_hours": 2,
+      "threshold_multiplier": 1.0,
+      "threshold_strategy": "max_f1_validation"
+    },
+    "output_dir": "results/runs",
+    "remediation": {
+      "auto_approve_low_risk": true,
+      "effectiveness": 0.8,
+      "mode": "DRY_RUN"
+    }
+  },
+  "created_utc": "2026-11-29T16:39:39.606117+00:00",
+  "disclaimer": "Synthetic benchmark; credits and savings are simulated.",
+  "generators": [
+    "primary",
+    "alternative"
+  ],
+  "git_commit": "c32cdff",
+  "quick": false,
+  "scar_version": "0.1.0",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "wall_s": 2230.086900016
+}

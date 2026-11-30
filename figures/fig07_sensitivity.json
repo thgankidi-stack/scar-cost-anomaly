@@ -1,0 +1,7 @@
+{
+  "figure": "fig07_sensitivity",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/sensitivity_summary.csv"
+  ],
+  "note": "Primary generator, mean over 5 seeds."
+}

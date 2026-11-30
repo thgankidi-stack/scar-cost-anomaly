@@ -1,0 +1,15 @@
+# Exact versions used for the reported benchmark (Python 3.12.16). Dataset hashes are only
+# guaranteed to match results/reference_hashes.json with these numpy/pandas versions.
+joblib==1.6.0
+matplotlib==3.10.3
+numpy==2.2.6
+pandas==2.3.2
+pytest==9.2.0
+pytest-cov==7.1.0
+PyYAML==6.0.2
+scikit-learn==1.9.1
+scipy==1.16.3
+shap==0.54.1
+tabulate==0.10.0
+threadpoolctl==3.8.0
+pyarrow==25.0.1

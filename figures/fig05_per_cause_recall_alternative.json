@@ -1,0 +1,7 @@
+{
+  "figure": "fig05_per_cause_recall_alternative",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/per_cause_summary.csv"
+  ],
+  "note": ""
+}

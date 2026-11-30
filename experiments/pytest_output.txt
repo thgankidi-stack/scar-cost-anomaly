@@ -1,0 +1,167 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.6.0 -- /usr/bin/python3
+rootdir: /root/repos/snowflake-cost-anomaly-research
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.14.2, cov-7.1.0
+collecting ... collected 101 items
+
+tests/integration/test_install.py::test_clean_install_in_fresh_venv PASSED [  0%]
+tests/integration/test_pipeline_cli.py::test_pipeline_metrics_ranges PASSED [  1%]
+tests/integration/test_pipeline_cli.py::test_pipeline_reproducible PASSED [  2%]
+tests/integration/test_pipeline_cli.py::test_cli_end_to_end PASSED       [  3%]
+tests/integration/test_pipeline_cli.py::test_cli_invalid_config PASSED   [  4%]
+tests/integration/test_pipeline_cli.py::test_cli_entrypoint_installed PASSED [  5%]
+tests/integration/test_pipeline_cli.py::test_benchmark_quick PASSED      [  6%]
+tests/integration/test_security.py::test_execute_always_refused PASSED   [  7%]
+tests/integration/test_security.py::test_no_execution_path_in_engine PASSED [  8%]
+tests/integration/test_security.py::test_rendered_sql_never_executed PASSED [  9%]
+tests/integration/test_security.py::test_no_secrets_in_repository PASSED [ 10%]
+tests/integration/test_security.py::test_env_example_has_no_values PASSED [ 11%]
+tests/integration/test_snowflake.py::test_connection_failure_is_normalised PASSED [ 12%]
+tests/integration/test_snowflake.py::test_connection_bad_account_normalised PASSED [ 13%]
+tests/integration/test_snowflake.py::test_map_account_usage_handles_invalid_timestamps_and_gaps PASSED [ 14%]
+tests/integration/test_snowflake.py::test_run_tag_literal_is_validated PASSED [ 15%]
+tests/integration/test_snowflake.py::test_live_telemetry_probe PASSED    [ 16%]
+tests/regression/test_legit_and_overlap.py::test_cahd_context_reduces_flags_on_declared_events PASSED [ 17%]
+tests/regression/test_legit_and_overlap.py::test_remediation_blocked_during_declared_events PASSED [ 18%]
+tests/regression/test_reproducibility.py::test_dataset_hashes_match_reference[primary] PASSED [ 19%]
+tests/regression/test_reproducibility.py::test_dataset_hashes_match_reference[alternative] PASSED [ 20%]
+tests/regression/test_savings_dedup.py::test_single_incident_reference PASSED [ 21%]
+tests/regression/test_savings_dedup.py::test_fragmented_incidents_not_double_counted PASSED [ 22%]
+tests/regression/test_savings_dedup.py::test_overlapping_incidents_not_double_counted PASSED [ 23%]
+tests/regression/test_savings_dedup.py::test_never_exceeds_injected_excess[1] PASSED [ 24%]
+tests/regression/test_savings_dedup.py::test_never_exceeds_injected_excess[2] PASSED [ 25%]
+tests/regression/test_savings_dedup.py::test_never_exceeds_injected_excess[5] PASSED [ 26%]
+tests/regression/test_savings_dedup.py::test_never_exceeds_injected_excess[10] PASSED [ 27%]
+tests/regression/test_savings_dedup.py::test_never_exceeds_injected_excess[20] PASSED [ 28%]
+tests/regression/test_savings_dedup.py::test_wrong_action_or_blocked_saves_nothing PASSED [ 29%]
+tests/regression/test_savings_dedup.py::test_false_positive_incident_saves_nothing PASSED [ 30%]
+tests/regression/test_savings_dedup.py::test_pipeline_savings_bounded PASSED [ 31%]
+tests/unit/test_config.py::test_defaults_validate PASSED                 [ 32%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw0] PASSED    [ 33%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw1] PASSED    [ 34%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw2] PASSED    [ 35%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw3] PASSED    [ 36%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw4] PASSED    [ 37%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw5] PASSED    [ 38%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw6] PASSED    [ 39%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw7] PASSED    [ 40%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw8] PASSED    [ 41%]
+tests/unit/test_config.py::test_invalid_configs_rejected[raw9] PASSED    [ 42%]
+tests/unit/test_config.py::test_invalid_yaml PASSED                      [ 43%]
+tests/unit/test_config.py::test_missing_file PASSED                      [ 44%]
+tests/unit/test_config.py::test_hash_stable_and_sensitive PASSED         [ 45%]
+tests/unit/test_detectors.py::test_registry PASSED                       [ 46%]
+tests/unit/test_detectors.py::test_interface_and_shapes[static_threshold] PASSED [ 47%]
+tests/unit/test_detectors.py::test_interface_and_shapes[rolling_mad] PASSED [ 48%]
+tests/unit/test_detectors.py::test_interface_and_shapes[seasonal] PASSED [ 49%]
+tests/unit/test_detectors.py::test_interface_and_shapes[isolation_forest] PASSED [ 50%]
+tests/unit/test_detectors.py::test_interface_and_shapes[cahd] PASSED     [ 51%]
+tests/unit/test_detectors.py::test_deterministic[static_threshold] PASSED [ 52%]
+tests/unit/test_detectors.py::test_deterministic[rolling_mad] PASSED     [ 53%]
+tests/unit/test_detectors.py::test_deterministic[seasonal] PASSED        [ 54%]
+tests/unit/test_detectors.py::test_deterministic[isolation_forest] PASSED [ 55%]
+tests/unit/test_detectors.py::test_deterministic[cahd] PASSED            [ 56%]
+tests/unit/test_detectors.py::test_rejects_label_columns[static_threshold] PASSED [ 57%]
+tests/unit/test_detectors.py::test_rejects_label_columns[rolling_mad] PASSED [ 58%]
+tests/unit/test_detectors.py::test_rejects_label_columns[seasonal] PASSED [ 59%]
+tests/unit/test_detectors.py::test_rejects_label_columns[isolation_forest] PASSED [ 60%]
+tests/unit/test_detectors.py::test_rejects_label_columns[cahd] PASSED    [ 61%]
+tests/unit/test_detectors.py::test_spike_scores_higher[static_threshold] PASSED [ 62%]
+tests/unit/test_detectors.py::test_spike_scores_higher[rolling_mad] PASSED [ 63%]
+tests/unit/test_detectors.py::test_spike_scores_higher[seasonal] PASSED  [ 64%]
+tests/unit/test_detectors.py::test_spike_scores_higher[isolation_forest] PASSED [ 65%]
+tests/unit/test_detectors.py::test_spike_scores_higher[cahd] PASSED      [ 66%]
+tests/unit/test_detectors.py::test_cahd_context_discount_only_on_declared_events PASSED [ 67%]
+tests/unit/test_detectors.py::test_cahd_materiality_gate PASSED          [ 68%]
+tests/unit/test_detectors.py::test_custom_detector_plugs_in PASSED       [ 69%]
+tests/unit/test_explain_remediate.py::test_rank_causes_signature PASSED  [ 70%]
+tests/unit/test_explain_remediate.py::test_rank_causes_all_zero_deterministic PASSED [ 71%]
+tests/unit/test_explain_remediate.py::test_explanations_have_required_fields PASSED [ 72%]
+tests/unit/test_explain_remediate.py::test_explanations_json_serialisable PASSED [ 73%]
+tests/unit/test_explain_remediate.py::test_missing_evidence_reported PASSED [ 74%]
+tests/unit/test_explain_remediate.py::test_policy_statuses PASSED        [ 75%]
+tests/unit/test_explain_remediate.py::test_audit_trail_records_dry_run PASSED [ 76%]
+tests/unit/test_explain_remediate.py::test_every_cause_has_policy PASSED [ 77%]
+tests/unit/test_features.py::test_no_label_columns PASSED                [ 78%]
+tests/unit/test_features.py::test_leakage_guard_rejects_labels PASSED    [ 79%]
+tests/unit/test_features.py::test_chronological_splits PASSED            [ 80%]
+tests/unit/test_features.py::test_duplicates_removed PASSED              [ 81%]
+tests/unit/test_features.py::test_missing_values_marked PASSED           [ 82%]
+tests/unit/test_features.py::test_declared_events_marked PASSED          [ 83%]
+tests/unit/test_generator.py::test_deterministic PASSED                  [ 84%]
+tests/unit/test_generator.py::test_seed_changes_output PASSED            [ 85%]
+tests/unit/test_generator.py::test_alternative_generator_differs PASSED  [ 86%]
+tests/unit/test_generator.py::test_grid_complete_and_unique PASSED       [ 87%]
+tests/unit/test_generator.py::test_episodes_do_not_overlap_per_warehouse PASSED [ 88%]
+tests/unit/test_generator.py::test_episodes_do_not_overlap_declared_events PASSED [ 89%]
+tests/unit/test_generator.py::test_labels_consistent PASSED              [ 90%]
+tests/unit/test_generator.py::test_positive_excess_per_episode PASSED    [ 91%]
+tests/unit/test_generator.py::test_missing_telemetry_flagged PASSED      [ 92%]
+tests/unit/test_generator.py::test_full_scale_volume PASSED              [ 93%]
+tests/unit/test_generator.py::test_covered_per_hour_union PASSED         [ 94%]
+tests/unit/test_generator.py::test_frame_hash_order_sensitive PASSED     [ 95%]
+tests/unit/test_metrics.py::test_point_metrics_basic PASSED              [ 96%]
+tests/unit/test_metrics.py::test_threshold_calibration_finds_separator PASSED [ 97%]
+tests/unit/test_metrics.py::test_group_incidents_merges_gaps PASSED      [ 98%]
+tests/unit/test_metrics.py::test_match_incidents_largest_overlap PASSED  [ 99%]
+tests/unit/test_metrics.py::test_mean_ci PASSED                          [100%]
+
+=============================== warnings summary ===============================
+../../../opt/coco-sandbox-pydeps/external/python_pip_coco_sandbox_linux_x86_64_anyio/site-packages/anyio/pytest_plugin.py:14
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+
+tests/integration/test_pipeline_cli.py::test_benchmark_quick
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /root/repos/snowflake-cost-anomaly-research/experiments/pytest_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                        Stmts   Miss  Cover
+---------------------------------------------------------------
+src/scar/__init__.py                            1      0   100%
+src/scar/cli.py                               139     16    88%
+src/scar/config.py                             95      4    96%
+src/scar/detectors/__init__.py                  0      0   100%
+src/scar/detectors/core.py                    199      3    98%
+src/scar/evaluation/__init__.py                 0      0   100%
+src/scar/evaluation/benchmark.py              148     59    60%
+src/scar/evaluation/metrics.py                 74      1    99%
+src/scar/evaluation/pipeline.py               218     16    93%
+src/scar/explainability/__init__.py             0      0   100%
+src/scar/explainability/rca.py                 89      4    96%
+src/scar/features/__init__.py                   0      0   100%
+src/scar/features/build.py                     47      2    96%
+src/scar/ingestion/__init__.py                  0      0   100%
+src/scar/ingestion/snowflake_telemetry.py     134     39    71%
+src/scar/remediation/__init__.py                0      0   100%
+src/scar/remediation/engine.py                102      1    99%
+src/scar/reporting/__init__.py                  0      0   100%
+src/scar/reporting/report.py                   17      0   100%
+src/scar/synthetic/__init__.py                  0      0   100%
+src/scar/synthetic/generator.py               309      6    98%
+---------------------------------------------------------------
+TOTAL                                        1572    151    90%
+================= 101 passed, 15 warnings in 132.22s (0:02:12) =================

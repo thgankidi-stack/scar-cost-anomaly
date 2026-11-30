@@ -1,0 +1,7 @@
+{
+  "figure": "fig01_architecture",
+  "sources": [
+    "src/scar/**"
+  ],
+  "note": "Schematic of implemented modules (not a result)."
+}

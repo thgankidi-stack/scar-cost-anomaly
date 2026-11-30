@@ -1,0 +1,12 @@
+                                 f1  pr_auc  incident_precision  rca_top1  legit_event_flag_rate
+generator   detector                                                                            
+alternative cahd              0.531   0.592               0.210     0.700                  0.024
+            isolation_forest  0.403   0.302               0.109     0.572                  0.621
+            rolling_mad       0.286   0.310               0.173     0.838                  0.276
+            seasonal          0.418   0.444               0.198     0.765                  0.254
+            static_threshold  0.404   0.422               0.266     0.825                  0.227
+primary     cahd              0.500   0.568               0.181     0.606                  0.009
+            isolation_forest  0.298   0.231               0.079     0.498                  0.525
+            rolling_mad       0.287   0.317               0.148     0.765                  0.285
+            seasonal          0.418   0.455               0.182     0.667                  0.293
+            static_threshold  0.349   0.388               0.210     0.800                  0.229

@@ -1,0 +1,7 @@
+{
+  "figure": "fig08_scalability",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/scalability.csv"
+  ],
+  "note": "Single machine, single process."
+}

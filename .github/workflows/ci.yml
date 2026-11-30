@@ -1,0 +1,59 @@
+name: ci
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python-version: "3.10"
+            deps: latest
+          - python-version: "3.12"
+            deps: latest
+          - python-version: "3.12"
+            deps: locked          # exact environment of the reported benchmark
+    name: offline-tests (${{ matrix.python-version }}, ${{ matrix.deps }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          if [ "${{ matrix.deps }}" = "locked" ]; then pip install -r requirements-lock.txt; fi
+          pip install -e ".[dev,explain]"
+          python -c "import numpy, pandas; print('numpy', numpy.__version__, 'pandas', pandas.__version__)"
+      - name: Unit, regression and integration tests (offline; Snowflake tests skipped)
+        env:
+          SCAR_SNOWFLAKE_TESTS: "0"
+        run: pytest -q --cov=scar --cov-report=term-missing
+      - name: CLI smoke test
+        run: |
+          scar --version
+          scar generate-data --days 21 --warehouses 4 --seed 1 --out /tmp/scar_data
+          printf "data:\n  days: 28\n  warehouses: 5\noutput_dir: /tmp/scar_runs\n" > /tmp/c.yml
+          scar detect --config /tmp/c.yml
+  snowflake-integration:
+    # Optional; runs only when the repository defines the SCAR_SNOWFLAKE_ACCOUNT secret.
+    if: ${{ github.event_name == 'push' && vars.SCAR_ENABLE_SNOWFLAKE_TESTS == '1' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev,snowflake]"
+      - name: Live telemetry probe
+        env:
+          SCAR_SNOWFLAKE_TESTS: "1"
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SCAR_SNOWFLAKE_ACCOUNT }}
+          SNOWFLAKE_USER: ${{ secrets.SCAR_SNOWFLAKE_USER }}
+          SNOWFLAKE_PASSWORD: ${{ secrets.SCAR_SNOWFLAKE_PASSWORD }}
+          SNOWFLAKE_ROLE: ${{ secrets.SCAR_SNOWFLAKE_ROLE }}
+          SNOWFLAKE_WAREHOUSE: SCAR_RESEARCH_WH
+        run: pytest -q tests/integration/test_snowflake.py

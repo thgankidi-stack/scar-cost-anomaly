@@ -1,0 +1,13 @@
+# Core (offline benchmark)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+matplotlib>=3.7
+pyarrow>=12
+tabulate>=0.9
+# Optional extras
+shap>=0.44                       # explain
+streamlit>=1.30                  # dashboard
+snowflake-connector-python>=3.0  # snowflake mode
+pytest>=7

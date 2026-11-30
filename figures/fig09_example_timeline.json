@@ -1,0 +1,9 @@
+{
+  "figure": "fig09_example_timeline",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/features.parquet",
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/scores.parquet",
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/runs/PRI-S42-ddb74205/ground_truth/episodes.csv"
+  ],
+  "note": ""
+}

@@ -1,0 +1,19 @@
+# SCAR default experiment configuration (all keys optional).
+data:
+  days: 90
+  warehouses: 20
+  seed: 42
+  generator: primary          # primary | alternative (held-out generator)
+  anomaly_magnitude: 1.0
+  episodes_per_warehouse: 2.5
+  telemetry_gap_rate: 0.004
+  train_frac: 0.6             # chronological: TRAIN 0-54d, VALIDATION 54-68d, TEST 68-90d
+  valid_frac: 0.15
+detect:
+  detectors: [static_threshold, rolling_mad, seasonal, isolation_forest, cahd]
+  merge_gap_hours: 2
+  threshold_multiplier: 1.0   # thresholds are calibrated on VALIDATION (max F1) for every detector
+remediation:
+  mode: DRY_RUN               # the only supported mode
+  effectiveness: 0.8
+output_dir: results/runs

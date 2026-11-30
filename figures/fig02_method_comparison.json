@@ -1,0 +1,7 @@
+{
+  "figure": "fig02_method_comparison",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/summary.csv"
+  ],
+  "note": "Mean and 95% percentile-bootstrap CI over seeds."
+}

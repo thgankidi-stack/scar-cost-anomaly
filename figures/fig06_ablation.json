@@ -1,0 +1,7 @@
+{
+  "figure": "fig06_ablation",
+  "sources": [
+    "/root/repos/snowflake-cost-anomaly-research/results/benchmark/ablation_summary.csv"
+  ],
+  "note": ""
+}
