@@ -1,18 +1,30 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "SCAR: Snowflake Cost Anomaly and Remediation Framework"
-abstract: "Open-source research software for cloud data warehouse cost anomaly detection, explainable root-cause ranking and policy-governed (dry-run) remediation, with a deterministic synthetic benchmark."
+message: If you use this research artifact, please cite it using the metadata below.
+title: SCAR v0.1.0 Reproducibility Capsule
 type: software
+authors:
+- family-names: Gankidi
+  given-names: Thirupathi
+  orcid: https://orcid.org/0009-0005-0883-387X
+- family-names: Sandra
+  given-names: Kuladeep
+- family-names: Ramesh Kumar
+  given-names: Ashwin
+- family-names: Bhusanurmath
+  given-names: Kirankumar
+- family-names: Maganur
+  given-names: Prabhugouda
+doi: 10.5281/zenodo.24706224
+url: https://doi.org/10.5281/zenodo.24706224
+repository-code: https://github.com/thgankidi-stack/scar-cost-anomaly
 version: 0.1.0
+
 license: Apache-2.0
-repository-code: "https://github.com/thgankidi-stack/snowflake-cost-anomaly-research"
+abstract: "Open-source research software for cloud data warehouse cost anomaly detection, explainable root-cause ranking and policy-governed remediation, with a deterministic synthetic benchmark."
 keywords:
   - Snowflake
   - FinOps
   - anomaly detection
   - explainability
   - cloud cost
-authors:
-  - family-names: "Gankidi"
-    given-names: "Thirupathi"
-    orcid: "https://orcid.org/0009-0005-0883-387X"
+  - research reproducibility

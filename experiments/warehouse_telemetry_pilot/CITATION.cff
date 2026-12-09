@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this research artifact, please cite it using the metadata below.
+title: A Snowflake warehouse telemetry dataset of query latency, lifecycle events,
+  and compute credits under two auto-suspend settings
+type: dataset
+authors:
+- family-names: Gankidi
+  given-names: Thirupathi
+- family-names: Sandra
+  given-names: Kuladeep
+- family-names: Ramesh Kumar
+  given-names: Ashwin
+- family-names: Bhusanurmath
+  given-names: Kirankumar
+- family-names: Maganur
+  given-names: Prabhugouda
+doi: 10.17632/fhmwc7bd35.1
+url: https://doi.org/10.17632/fhmwc7bd35.1
+repository-code: https://github.com/thgankidi-stack/scar-cost-anomaly/tree/7c18c94a2253467390b19bddc66534cc0e67cba6/experiments/warehouse_telemetry_pilot
+version: '1'
